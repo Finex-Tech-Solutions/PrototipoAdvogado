@@ -24,6 +24,7 @@ import { Input } from './components/ui/input';
 import { Textarea } from './components/ui/textarea';
 import './App.css';
 
+import FotoGrupo from './assets/imgs/AALV-1.jpeg'
 import heroBackground from './assets/hero-background.jpg';
 import escritorioModerno from './assets/escritorio-moderno.jpeg';
 
@@ -179,7 +180,7 @@ function App() {
       <section id="inicio" className="relative min-h-screen flex items-center">
         <div 
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${heroBackground})` }}
+          style={{ backgroundImage: `url(${FotoGrupo})` }}
         />
         <div className="absolute inset-0 hero-gradient" />
         
