@@ -24,9 +24,11 @@ import { Input } from './components/ui/input';
 import { Textarea } from './components/ui/textarea';
 import './App.css';
 
-import FotoGrupo from './assets/imgs/AALV-1.jpeg'
-import heroBackground from './assets/hero-background.jpg';
-import escritorioModerno from './assets/escritorio-moderno.jpeg';
+import FotoGrupo from './assets/fotos-membros/AALV-1.jpeg'
+import logoNoText from './assets/logomarcas/PNG-SEM-FUNDO.png'
+import HeroEscritorio from './assets/hero-background.jpg'
+import { ArrowLeft } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -105,26 +107,26 @@ function App() {
     <div className={`min-h-screen smooth-scroll ${theme}`}>
       {/* Header */}
       {/* Header */}
-      <header className="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+      <header className=" fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2">
-              <Scale className="w-8 h-8 text-gray-700" />
-              <span className="text-xl font-bold text-gray-800">Advocacia Moderna</span>
+             <img src={logoNoText} alt="logo advocacia moderna" className="w-16 h-16" />
+              <span className="text-xl font-bold text-gray-900">Advocacia Moderna</span>
             </div>
             
             {/* Desktop Menu */}
             <nav className="hidden md:flex items-center space-x-8">
-              <button onClick={() => scrollToSection("inicio")} className="text-gray-600 hover:text-gray-800 transition-colors">
+              <button onClick={() => scrollToSection("inicio")} className="text-gray-600 hover:text-gray-800 cursor-pointer transition-colors">
                 Início
               </button>
-              <button onClick={() => scrollToSection("sobre")} className="text-gray-600 hover:text-gray-800 transition-colors">
+              <button onClick={() => scrollToSection("sobre")} className="text-gray-600 hover:text-gray-800 cursor-pointer  transition-colors">
                 Sobre
               </button>
-              <button onClick={() => scrollToSection("servicos")} className="text-gray-600 hover:text-gray-800 transition-colors">
+              <button onClick={() => scrollToSection("servicos")} className="text-gray-600 hover:text-gray-800 cursor-pointer  transition-colors">
                 Serviços
               </button>
-              <button onClick={() => scrollToSection("contato")} className="text-gray-600 hover:text-gray-800 transition-colors">
+              <button onClick={() => scrollToSection("contato")} className="text-gray-600  hover:text-gray-800 cursor-pointer transition-colors">
                 Contato
               </button>
               <Button className="btn-primary px-6 py-2 rounded-lg">
@@ -180,7 +182,7 @@ function App() {
       <section id="inicio" className="relative min-h-screen flex items-center">
         <div 
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${FotoGrupo})` }}
+          style={{ backgroundImage: `url(${HeroEscritorio})` }}
         />
         <div className="absolute inset-0 hero-gradient" />
         
@@ -306,7 +308,7 @@ function App() {
             </div>
             <div>
               <img 
-                src={escritorioModerno} 
+                src={FotoGrupo} 
                 alt="Escritório moderno" 
                 className="rounded-lg shadow-lg w-full h-auto"
               />
@@ -347,7 +349,7 @@ function App() {
                 <button
                   key={index}
                   className={`w-3 h-3 rounded-full transition-colors ${
-                    index === currentTestimonial ? 'bg-blue-600' : 'bg-gray-300'
+                    index === currentTestimonial ? 'bg-blue-950' : 'bg-gray-300'
                   }`}
                   onClick={() => setCurrentTestimonial(index)}
                 />
