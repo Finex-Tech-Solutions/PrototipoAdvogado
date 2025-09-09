@@ -27,6 +27,8 @@ import './App.css';
 import FotoGrupo from './assets/fotos-membros/AALV-1.jpeg'
 import logoNoText from './assets/logomarcas/PNG-SEM-FUNDO.png'
 import HeroEscritorio from './assets/hero-background.jpg'
+import SorrisoTelefone from './assets/fotos-membros/AALV-10.jpg'
+import PoseAdvogada from './assets/fotos-membros/AALV-11.jpg'
 import { ArrowLeft } from 'lucide-react';
 import { ArrowRight } from 'lucide-react';
 
@@ -111,16 +113,16 @@ function App() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2">
-             <img src={logoNoText} alt="logo advocacia moderna" className="w-16 h-16" />
+              <img src={logoNoText} alt="logo advocacia moderna" className="w-16 h-16" />
               <span className="text-xl font-bold text-gray-900">Advocacia Moderna</span>
             </div>
-            
+
             {/* Desktop Menu */}
             <nav className="hidden md:flex items-center space-x-8">
               <button onClick={() => scrollToSection("inicio")} className="text-gray-600 hover:text-gray-800 cursor-pointer transition-colors">
                 Início
               </button>
-              <button onClick={() => scrollToSection("sobre")} className="text-gray-600 hover:text-gray-800 cursor-pointer  transition-colors">
+              <button onClick={() => scrollToSection("sobre1")} className="text-gray-600 hover:text-gray-800 cursor-pointer  transition-colors">
                 Sobre
               </button>
               <button onClick={() => scrollToSection("servicos")} className="text-gray-600 hover:text-gray-800 cursor-pointer  transition-colors">
@@ -138,7 +140,7 @@ function App() {
             </nav>
 
             {/* Mobile Menu Button */}
-            <button 
+            <button
               className="md:hidden"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
             >
@@ -180,12 +182,12 @@ function App() {
 
       {/* Hero Section */}
       <section id="inicio" className="relative min-h-screen flex items-center">
-        <div 
+        <div
           className="absolute inset-0 bg-cover bg-center"
           style={{ backgroundImage: `url(${HeroEscritorio})` }}
         />
         <div className="absolute inset-0 hero-gradient" />
-        
+
         <div className="relative container mx-auto px-4 text-center text-white">
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
             Advocacia Moderna e Confiável
@@ -194,13 +196,13 @@ function App() {
             Soluções jurídicas personalizadas com excelência e transparência
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button 
+            <Button
               className="btn-primary px-8 py-3 text-lg rounded-lg"
               onClick={() => scrollToSection('contato')}
             >
               Agende sua Consulta Gratuita
             </Button>
-            <Button 
+            <Button
               className="btn-secondary px-8 py-3 text-lg rounded-lg"
               onClick={() => scrollToSection('servicos')}
             >
@@ -278,17 +280,20 @@ function App() {
         </div>
       </section>
 
-      {/* Sobre Nós */}
-      <section id="sobre" className="py-20 bg-gray-50">
+      {/* Sobre nós 1 */}
+      <section id="sobre1" className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
-                Conheça Nossa Equipe
+                Sobre a equipe
               </h2>
-              <p className="text-lg text-gray-600 mb-6">
-                Somos um escritório de advocacia moderno, comprometido em oferecer soluções jurídicas 
-                inovadoras e eficazes. Nossa equipe é formada por profissionais experientes e dedicados, 
+              <p className="text-md text-gray-600 mb-6">
+                O Araújo, Azevedo, Leal & Vieira – Advocacia Especializada, carinhosamente
+                conhecido como 2ALV, é um escritório sediado em Salvador/BA, com atuação em todo
+                o território nacional. Fundado por quatro advogados, o escritório nasceu do encontro
+                entre trajetórias individuais já consolidadas e de um propósito comum: oferecer
+                soluções jurídicas de excelência, com estratégia, sensibilidade e visão integrada.
                 que trabalham com ética, transparência e foco nos resultados.
               </p>
               <div className="grid grid-cols-3 gap-6 text-center">
@@ -307,9 +312,82 @@ function App() {
               </div>
             </div>
             <div>
-              <img 
-                src={FotoGrupo} 
-                alt="Escritório moderno" 
+              <img
+                src={FotoGrupo}
+                alt="Escritório moderno"
+                className="rounded-lg shadow-lg w-full h-auto"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Sobre nós 2 */}
+      <section id="sobre2" className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <img
+                src={SorrisoTelefone}
+                alt="Escritório moderno"
+                className="rounded-lg shadow-lg w-full h-auto"
+              />
+            </div>
+            <div>
+              <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                Nossa história
+              </h2>
+              <p className="text-md text-gray-600 mb-6">
+                Antes da fundação da 2ALV, cada sócio já atuava de forma especializada em sua
+                respectiva área do Direito. A partir da escuta dos próprios clientes e da vivência prática
+                da advocacia, perceberam que o mercado demandava mais do que especialidades
+                isoladas — demandava conexão entre saberes jurídicos e soluções completas para
+                problemas complexos e interligados.
+              </p>
+                <p className="text-md text-gray-600 mb-6">
+
+                Afinal, a vida não é compartimentalizada. Um conflito tributário pode ter origem em
+                uma questão trabalhista, que se desdobra em implicações criminais e afeta diretamente
+                consumidores ou parceiros comerciais.
+              </p>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+      {/* Sobre nós 3 */}
+      <section id="sobre1" className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                Nossos propósitos
+              </h2>
+              <p className="text-md text-gray-600 mb-6">
+                Foi com esse olhar atento à fluidez da vida real
+                que a 2ALV se estruturou como um escritório multiespecializado, capaz de reunir
+                diferentes áreas do Direito para atuar de forma coordenada, estratégica e eficaz.
+              </p>
+                  <p className="text-md text-gray-600 mb-6">
+         Na 2ALV, cada sócio mantém atuação técnica aprofundada na sua área, acompanhando
+diariamente as atualizações legislativas, jurisprudenciais e normativas. No entanto,
+nenhum caso é tratado de forma isolada: as demandas são analisadas em conjunto, por
+diferentes perspectivas, o que permite entregas mais completas, personalizadas e
+assertivas.
+              </p>
+
+              <p className="text-md font-bold text-gray-600 mb-6">
+                Assim, mais do que um escritório de advocacia, a 2ALV é um ecossistema jurídico
+colaborativo, que une técnica, estratégia e humanidade para entregar resultados
+sustentáveis e estabelecer relações duradouras com seus clientes, parceiros, equipe e
+com a sociedade.
+              </p>
+            </div>
+            <div>
+              <img
+                src={PoseAdvogada}
+                alt="Escritório moderno"
                 className="rounded-lg shadow-lg w-full h-auto"
               />
             </div>
@@ -348,9 +426,8 @@ function App() {
               {testimonials.map((_, index) => (
                 <button
                   key={index}
-                  className={`w-3 h-3 rounded-full transition-colors ${
-                    index === currentTestimonial ? 'bg-blue-950' : 'bg-gray-300'
-                  }`}
+                  className={`w-3 h-3 rounded-full transition-colors ${index === currentTestimonial ? 'bg-blue-950' : 'bg-gray-300'
+                    }`}
                   onClick={() => setCurrentTestimonial(index)}
                 />
               ))}
@@ -446,7 +523,7 @@ function App() {
                 Soluções jurídicas modernas e confiáveis para você e sua empresa.
               </p>
             </div>
-            
+
             <div>
               <h4 className="text-lg font-bold mb-4">Links Úteis</h4>
               <div className="space-y-2">
@@ -455,7 +532,7 @@ function App() {
                 <div><a href="#" className="text-gray-400 hover:text-white transition-colors">FAQ</a></div>
               </div>
             </div>
-            
+
             <div>
               <h4 className="text-lg font-bold mb-4">Redes Sociais</h4>
               <div className="space-y-2">
@@ -465,7 +542,7 @@ function App() {
               </div>
             </div>
           </div>
-          
+
           <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
             <p>&copy; 2024 Advocacia Moderna. Todos os direitos reservados.</p>
           </div>
