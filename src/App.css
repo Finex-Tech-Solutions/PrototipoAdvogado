@@ -74,6 +74,7 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+  --navy-blue: #001F3F;
   
   /* Custom colors for law firm - Gray and Beige Theme */
   --law-gray-primary: #4A4A4A;
@@ -190,6 +191,18 @@
 
 .dark .text-gray-600 {
   color: var(--law-gray-secondary);
+}
+
+.dark .text-gray-700{
+  color: var(--foreground);
+}
+
+.dark .header-logo-text {
+  color: var(--law-white);
+}
+
+.dark a:hover {
+  color: var(--law-beige-secondary);
 }
 
 .dark .btn-primary {
